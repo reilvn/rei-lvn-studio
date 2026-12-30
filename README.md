@@ -1,37 +1,181 @@
-Download v1.0 Beta https://github.com/reilvn/rei-lvn-studio/releases/tag/v1.0-beta
+<p align="right"><a href="#русская-версия">Читать на русском →</a></p>
 
-Join our Discord https://discord.gg/JnKrXgFwHC
+<p align="center">
+  <img src="assets/banner.png" alt="rei lvn studio — Make practice feel like progress. 511 design quests, 10 creative modes, 52 visual themes." width="1280">
+</p>
 
-rei lvn studio
-Practice. Reflect. Grow.
-Design quests · Local AI feedback · Personal progression
+<h1 align="center">rei lvn studio</h1>
 
-See Releases
-English
-rei lvn studio is a creative workspace for graphic designers who want to practice, experiment and develop their personal style.
-- 511 bilingual design quests, 10 modes, 5 categories and 7 difficulty ranks.
-- 20 campaign levels, timed Blitz challenges, palettes and creative constraints.
-- Local gallery and archive of completed work.
-- 52 visual themes, 21 mastery ranks, 60 achievements, 42 frames and 42 profile effects.
-- Optional local AI artwork feedback with Qwen3.5 4B and 9B via Ollama.
-v1.0 Closed Beta · Windows 10/11 x64. Download the Windows ZIP from Releases, extract it, and launch rei lvn studio.exe. No account is needed. The core app works offline; AI is optional and its models are downloaded separately. The archive includes English and Russian guides.
+<p align="center">
+  <img alt="Version: v1.0-beta" src="https://img.shields.io/badge/version-v1.0--beta-96A6EE?style=flat-square">
+  <img alt="Windows 10/11 x64" src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-3578C0?style=flat-square">
+  <img alt="Offline-first" src="https://img.shields.io/badge/mode-Offline--First-76C4AA?style=flat-square">
+  <img alt="Free" src="https://img.shields.io/badge/price-Free-96A6EE?style=flat-square">
+  <a href="https://discord.gg/JnKrXgFwHC"><img alt="Join Discord" src="https://img.shields.io/badge/community-Discord-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
+</p>
 
-AI feedback is subjective and may be incorrect. Quest completion awards XP; AI scores do not affect progression. The executable is unsigned; do not disable your security software. Review the release notes and official SHA-256 checksum.
+<p align="center">
+  <strong>A creative workspace for graphic designers. Practice. Reflect. Grow.</strong><br>
+  Design quests · Personal progression · Optional local AI feedback
+</p>
 
-Community, questions and bug reports: see the Discord invitation in the release description. Joining Discord is optional.
-Русский
-rei lvn studio — творческая лаборатория для графических дизайнеров: практика, эксперименты и развитие собственного стиля.
-- 511 двуязычных квестов, 10 режимов, 5 категорий, 7 сложностей.
-- 20 уровней кампании, блиц-задания на время, палитры и ограничения.
-- Локальная галерея и архив выполненных работ.
-- 52 темы, 21 ранг, 60 достижений, 42 рамки и 42 эффекта профиля.
-- Необязательная локальная оценка работ Qwen3.5 4B и 9B через Ollama.
-v1.0 Closed Beta · Windows 10/11 x64. Скачай ZIP для Windows из Releases, распакуй его и запусти rei lvn studio.exe. Аккаунт не нужен. Основное приложение работает офлайн; AI необязателен, модели скачиваются отдельно. В архиве инструкции на двух языках.
+<p align="center">
+  <a href="https://github.com/reilvn/rei-lvn-studio/releases/download/v1.0-beta/rei_lvn_studio_v1.0_Closed_Beta_Windows_GitHub.zip"><img alt="Download Windows beta" src="https://img.shields.io/badge/DOWNLOAD-WINDOWS%20BETA-96A6EE?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="https://github.com/reilvn/rei-lvn-studio/releases/tag/v1.0-beta"><img alt="Release notes" src="https://img.shields.io/badge/RELEASE-NOTES-252B3D?style=for-the-badge"></a>
+  <a href="https://discord.gg/JnKrXgFwHC"><img alt="Join the community" src="https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
+</p>
 
-Оценки AI субъективны и могут быть ошибочными. XP начисляется за выполнение квестов, оценка AI на него не влияет. EXE не подписан; не отключай защиту Windows. Сверяй официальную контрольную сумму SHA-256 из описания релиза.
+<p align="center">Free · Windows 10/11 x64 · No account · 30.6 MiB ZIP</p>
+<p align="center"><img src="assets/demo.gif" alt="Animated walkthrough of real product screens: generate a design quest, create and reflect on your work." width="1120"></p>
 
-Общение, вопросы и баг-репорты: ссылка на Discord находится в описании релиза. Вступление необязательно.
-Distribution / Распространение
-This repository is for official release distribution and feedback; the application source code is not published here. Third-party components retain their own licenses, included in the Windows archive.
+## English
 
-Этот репозиторий предназначен для распространения официальных сборок и обратной связи; исходный код приложения здесь не опубликован. Сторонние компоненты сохраняют собственные лицензии, включённые в архив.
+A blank canvas shouldn't stop you from creating. **rei lvn studio** gives you structured design practice, a place to keep completed work, and visible progress along the way. Use your favorite design tools to create the artwork. The studio helps you decide what to make, keep practicing, and see how far you've come.
+
+### Explore the studio
+
+| Design quests | Timed Blitz |
+| :--: | :--: |
+| <a href="assets/quest.png"><img src="assets/quest.png" alt="Quest generator with creative modes and colour palette" width="500"></a> | <a href="assets/blitz.png"><img src="assets/blitz.png" alt="Blitz challenge with five-minute timer" width="500"></a> |
+| **Optional AI review** | **Personal progression** |
+| <a href="assets/ai-review.png"><img src="assets/ai-review.png" alt="Artwork review workspace with optional local AI" width="500"></a> | <a href="assets/profile.png"><img src="assets/profile.png" alt="Profile with XP, mastery and a cosmetic preview" width="500"></a> |
+
+*Click any screenshot to see the full-size interface. [Explore the theme selector →](assets/themes.png)*
+
+### What's inside
+
+| Practice | Reflect | Grow |
+| --- | --- | --- |
+| 511 bilingual design quests | Local gallery and completed work archive | 21 mastery tiers |
+| 10 creative modes and 5 categories | Optional local AI review | 60 achievements |
+| 7 difficulty ranks (D–SSS) | Keep your artwork and progress on your PC | 42 frames and 42 profile effects |
+| 20 campaign levels and timed Blitz | Use any design editor you prefer | 52 visual themes |
+
+XP comes from completing quests, **not AI ratings**. The core app works offline; no account, subscriptions or paid feature tiers are required. The interface is available in English and Russian.
+
+### Getting started
+
+1. [Download the Windows ZIP](https://github.com/reilvn/rei-lvn-studio/releases/tag/v1.0-beta) from the release page, not the autogenerated source-code archives.
+2. Extract the entire archive into a regular folder.
+3. Launch `rei lvn studio.exe`. The interface opens in your installed Microsoft Edge or Chrome.
+4. Choose a design quest, mode and difficulty. Create your artwork in your usual editor.
+5. Complete the quest, attach your artwork and earn XP. AI review is entirely optional.
+
+The included `rei lvn studio - offline.html` is a browser fallback with separate local storage and no AI. Use a JSON backup to transfer progress between it and the EXE.
+
+### System requirements
+
+| Mode | Configuration |
+| --- | --- |
+| Core studio (offline) | Windows 10/11 x64, installed Edge or Chrome, free disk space for the app and artwork. Core features have been tested on an 8 GB RAM laptop with integrated graphics; no dedicated GPU or Ollama required. |
+| Optional AI – Qwen3.5 4B | Windows 10 22H2+ / Windows 11, Ollama, around 16 GB RAM and 4–6 GB VRAM recommended; allow about 4.5 GB for model files. |
+| Optional AI – Qwen3.5 9B | Windows 10 22H2+ / Windows 11, Ollama, around 24–32 GB RAM and 8–12 GB VRAM recommended; allow about 8 GB for model files. |
+
+AI figures are recommendations, not hard minimums or fixed performance guarantees. CPU inference is possible but generally slower. Ollama itself needs additional storage; the initial model download requires an internet connection.
+
+### Optional local AI
+
+1. Install and launch [Ollama for Windows](https://ollama.com/download/windows).
+2. In the studio, open **AI**, choose Qwen3.5 4B or 9B and check the connection.
+3. Download the selected model and wait for it to finish. Keep Ollama running.
+4. Attach your artwork and choose **Review result**. The detailed bilingual AI guide is included in the archive.
+
+The artwork is sent to your local Ollama instance only after confirmation. AI may misread text, composition, creative intent or experimental graphics; feedback is a perspective, not a verdict. Free review awards no XP.
+
+### Download integrity & safety
+
+This is an unsigned Windows beta. Microsoft SmartScreen may show a publisher warning. Download only the official release archive, verify the checksum below, and scan the file with your security software. **Do not disable protection or bypass a warning you cannot verify.** If blocked, tell the project owner the exact warning.
+
+Official Windows ZIP SHA-256:
+
+```
+628d655749adac9ee153eb03f5bf8daa197a1a01289c90c3d45c5d9606ed6653
+```
+
+To compare on Windows, open PowerShell in the download folder:
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\rei_lvn_studio_v1.0_Closed_Beta_Windows_GitHub.zip
+```
+
+The value must match the published release checksum. A matching hash identifies the same file; it is not a malware scan or a guarantee of safety.
+
+### Feedback and backups
+
+- [Join Discord](https://discord.gg/JnKrXgFwHC) to share your work, ask questions or discuss the beta. Joining is optional.
+- [Report an issue or suggest a feature](https://github.com/reilvn/rei-lvn-studio/issues/new/choose).
+- Progress and artwork are stored locally in `%APPDATA%\rei lvn studio`. Export a JSON backup from **Data & backup** before updating.
+- [Read the changelog](CHANGELOG.md). The beta may contain bugs; feedback is welcome.
+
+If you enjoy using the studio, a ⭐ on GitHub helps others discover it.
+
+---
+
+## Русская версия
+
+**rei lvn studio** — творческая лаборатория для графических дизайнеров. Выбирай квест, создавай работу в привычном редакторе, сохраняй результат и наблюдай за собственным ростом.
+
+<p align="center">
+  <a href="https://github.com/reilvn/rei-lvn-studio/releases/tag/v1.0-beta"><strong>Скачать v1.0 Beta</strong></a> ·
+  <a href="https://discord.gg/JnKrXgFwHC"><strong>Discord</strong></a> ·
+  <a href="https://github.com/reilvn/rei-lvn-studio/issues/new/choose">Обратная связь</a>
+</p>
+
+### Возможности
+
+- 511 двуязычных дизайн-квестов, 10 режимов, 5 категорий и 7 рангов сложности D–SSS.
+- 20 уровней кампании, блиц-задания на время, палитры и творческие ограничения.
+- Локальная галерея, архив работ и необязательная AI-оценка.
+- 52 визуальные темы, 21 ранг мастерства, 60 достижений, 42 рамки и 42 эффекта профиля.
+
+Основное приложение полностью бесплатно, работает офлайн и не требует аккаунта. XP начисляется за завершение квестов, а не за оценки AI. Есть русский и английский интерфейсы.
+
+### Как начать
+
+1. Скачай официальный ZIP для Windows из [Releases](https://github.com/reilvn/rei-lvn-studio/releases/tag/v1.0-beta).
+2. Распакуй архив целиком в обычную папку.
+3. Открой `rei lvn studio.exe`; интерфейс запустится в установленном Microsoft Edge или Chrome.
+4. Выбирай квест, создавай работу и прикрепляй результат. За завершение квеста начисляется XP.
+5. По мере практики открывай рамки, эффекты и новые уровни мастерства.
+
+Запасной `offline.html` работает отдельно в браузере, без AI; между версиями переноси данные через JSON-бэкап.
+
+### Системные требования
+
+| Режим | Рекомендации |
+| --- | --- |
+| Основной офлайн-режим | Windows 10/11 x64, Edge или Chrome, место для приложения и работ. Проверено на ноутбуке с 8 ГБ ОЗУ и встроенной графикой. Ollama и дискретная видеокарта не обязательны. |
+| AI: Qwen3.5 4B | Windows 10 22H2+ / Windows 11, Ollama, около 16 ГБ ОЗУ и 4–6 ГБ VRAM, около 4,5 ГБ под модель. |
+| AI: Qwen3.5 9B | Windows 10 22H2+ / Windows 11, Ollama, около 24–32 ГБ ОЗУ и 8–12 ГБ VRAM, около 8 ГБ под модель. |
+
+Это ориентиры для AI, не строгие минимумы и не гарантия скорости. Учитывай дополнительное место для Ollama; первый запуск загрузки моделей требует интернета.
+
+### Необязательный локальный AI
+
+1. Установи [Ollama для Windows](https://ollama.com/download/windows) и запусти её.
+2. В студии открой вкладку **AI**, выбери 4B или 9B и проверь соединение.
+3. Скачай модель. Дождись окончания загрузки.
+4. Прикрепи работу, запусти локальную оценку. Подробный двуязычный гайд есть в архиве.
+
+AI может ошибаться, особенно при оценке экспериментальной графики и авторского замысла. Не воспринимай оценку как вердикт и помни, что она не влияет на XP.
+
+### Безопасность и поддержка
+
+EXE не подписан коммерческим сертификатом. SmartScreen может показать предупреждение об неизвестном издателе. Загружай файлы из официального релиза, сверяй SHA-256 и проверяй их антивирусом. Не отключай защиту и не игнорируй предупреждение, причину которого не можешь проверить. При блокировке сообщи автору точный текст ошибки.
+
+Контрольная сумма официального Windows ZIP приведена выше в разделе **Download integrity & safety**.
+
+- [Discord студии](https://discord.gg/JnKrXgFwHC), вступление необязательно.
+- [Баг-репорты и предложения](https://github.com/reilvn/rei-lvn-studio/issues/new/choose).
+- Данные хранятся в `%APPDATA%\rei lvn studio`. Перед обновлением экспортируй JSON-бэкап.
+- [История обновлений](CHANGELOG.md).
+
+Если приложение помогает тебе практиковаться, можешь поддержать проект звездой на GitHub.
+
+---
+
+### Distribution / Распространение
+
+This repository distributes official builds and collects feedback. The application is free to use but its source code is not published here. Third-party components retain their own licenses, included in the release archive.
+
+Этот репозиторий предназначен для распространения официальных сборок и обратной связи. Приложение бесплатное, его исходный код не опубликован. Лицензии сторонних компонентов находятся в архиве релиза.
